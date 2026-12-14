@@ -5,7 +5,7 @@
       "hint": "Plan d'action / science",
       "page": "https://www.data.gouv.fr/datasets/anr-01-projets-anr-dos-et-dgds-detail-des-projets-et-des-partenaires",
       "api": "https://www.data.gouv.fr/api/1/datasets/anr-01-projets-anr-dos-et-dgds-detail-des-projets-et-des-partenaires/",
-      "dataset_last_modified": "2026-12-01T23:25:03.558000+00:00",
+      "dataset_last_modified": "2026-12-10T10:25:49.230000+00:00",
       "projets": {
         "id": "8361d9ce-7426-40dc-8803-2807783db4c2",
         "title": "anr-dgds-depuis-2010-projets-finances-20261202-projets.xlsx",
@@ -27,26 +27,26 @@
       "hint": "Investissements d'avenir (PIA)",
       "page": "https://www.data.gouv.fr/datasets/anr-02-projets-anr-dgpie-detail-des-projets-et-des-partenaires",
       "api": "https://www.data.gouv.fr/api/1/datasets/anr-02-projets-anr-dgpie-detail-des-projets-et-des-partenaires/",
-      "dataset_last_modified": "2026-12-04T13:52:33.685000+00:00",
+      "dataset_last_modified": "2026-12-10T09:30:01.300000+00:00",
       "projets": {
         "id": "eaed80ff-79e5-4eba-bf91-d93599f2032a",
-        "title": "anr-dgpie-depuis-2010-projets-finances-20261204-projets.xlsx",
-        "last_modified": "2026-12-04T13:51:54.900000+00:00",
+        "title": "anr-dgpie-depuis-2010-projets-finances-20261210-projets.xlsx",
+        "last_modified": "2026-12-10T09:29:31.284000+00:00",
         "format": "xlsx",
         "url": "https://www.data.gouv.fr/api/1/datasets/r/eaed80ff-79e5-4eba-bf91-d93599f2032a"
       },
       "partenaires": {
         "id": "3eb8c4a5-0dee-43e0-8e61-34d634cd7b6b",
-        "title": "anr-dgpie-depuis-2010-projets-finances-20261204-partenaires.xlsx",
-        "last_modified": "2026-12-04T13:52:05.392000+00:00",
+        "title": "anr-dgpie-depuis-2010-projets-finances-20261210-partenaires.xlsx",
+        "last_modified": "2026-12-10T09:29:40.425000+00:00",
         "format": "xlsx",
         "url": "https://www.data.gouv.fr/api/1/datasets/r/3eb8c4a5-0dee-43e0-8e61-34d634cd7b6b"
       },
-      "rows": 17098
+      "rows": 17100
     }
   },
-  "built_at": "2026-12-07T16:45:10.789185+00:00",
-  "rows": 103091,
-  "new_projects": 305,
+  "built_at": "2026-12-14T22:05:39.315607+00:00",
+  "rows": 103093,
+  "new_projects": 1,
   "data_json_mb": 39.35
 }
